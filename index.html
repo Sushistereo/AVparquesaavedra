@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asamblea Interbarrial Parque Saavedra</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header Fijo con Menú Hamburguesa -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <img src="logo.jpg" alt="Logo" class="navbar-logo-img">
+                <span class="navbar-title">AIPS</span>
+            </div>
+            <button class="hamburger" id="hamburger" aria-label="Menú de navegación">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </div>
+        <div class="nav-menu" id="navMenu">
+            <a href="#inicio" class="nav-link">Inicio</a>
+            <a href="#proxima" class="nav-link">Próxima Asamblea</a>
+            <a href="#sobre" class="nav-link">Sobre Nosotros</a>
+            <a href="#documentos" class="nav-link">Documentos</a>
+        </div>
+    </nav>
+
+    <header id="inicio">
+        <div class="logo-container">
+            <img src="logo.jpg" alt="Logo Asamblea Parque Saavedra" class="logo">
+        </div>
+        <h1 class="main-title">Asamblea Interbarrial<br>Parque Saavedra</h1>
+    </header>
+
+    <main class="container">
+        <!-- Foto de la Bandera -->
+        <section class="bandera-section">
+            <div class="image-container">
+                <img src="bandera.png" alt="Foto de la Bandera" class="bandera-img">
+            </div>
+        </section>
+
+        <!-- Próxima Asamblea -->
+        <section class="proxima-asamblea" id="proxima">
+            <div class="asamblea-card">
+                <h2>Próxima Asamblea</h2>
+                <div class="asamblea-info">
+                    <p class="dia">📅 Sábado 16:00</p>
+                    <p class="lugar">📍 Mural del Calamar</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sobre la Asamblea -->
+        <section class="sobre-asamblea" id="sobre">
+            <h2 class="section-title">Sobre la Asamblea</h2>
+
+            <details class="accordion-item" open>
+                <summary>Objetivos</summary>
+                <div class="accordion-content">
+                    <p>La Asamblea Interbarrial Parque Saavedra es un espacio de organización vecinal y participación democrática donde lxs vecinxs nos juntamos para debatir, decidir y accionar sobre las problemáticas de nuestro barrio.</p>
+                    <ul>
+                        <li>Fortalecer la organización popular y vecinal</li>
+                        <li>Defender los espacios públicos y verdes del barrio</li>
+                        <li>Impulsar la participación democrática y horizontal</li>
+                        <li>Generar redes de solidaridad y apoyo mutuo</li>
+                    </ul>
+                </div>
+            </details>
+
+            <details class="accordion-item">
+                <summary>Historia</summary>
+                <div class="accordion-content">
+                    <p>Nuestra asamblea nace de la necesidad de organizarnos como vecinxs para defender nuestro barrio y construir comunidad. A través de la lucha y la organización colectiva, hemos logrado mantener vivo el espíritu asambleario y la participación vecinal.</p>
+                    <p>Desde nuestros inicios, hemos trabajado en diversas campañas y proyectos que buscan mejorar la calidad de vida en el barrio y fortalecer los lazos entre vecinxs.</p>
+                </div>
+            </details>
+
+            <details class="accordion-item">
+                <summary>Comisiones</summary>
+                <div class="accordion-content">
+                    <p>Trabajamos organizadxs en distintas comisiones temáticas:</p>
+                    <ul>
+                        <li><strong>Comunicación:</strong> Difusión, redes sociales y materiales gráficos</li>
+                        <li><strong>Espacios Verdes:</strong> Cuidado y defensa de plazas y parques</li>
+                        <li><strong>Cultura:</strong> Organización de actividades culturales y recreativas</li>
+                        <li><strong>Economía Popular:</strong> Ferias, trueque y redes de intercambio</li>
+                    </ul>
+                </div>
+            </details>
+        </section>
+
+        <!-- Documentos y Artículo -->
+        <section class="documentos" id="documentos">
+            <h2 class="section-title">Documentos y Artículos</h2>
+
+            <details class="accordion-item">
+                <summary>Textos</summary>
+                <div class="accordion-content">
+                    <ul class="doc-list">
+                        <li><a href="#" class="doc-link">📄 Principios de la Asamblea</a></li>
+                        <li><a href="#" class="doc-link">📄 Documento fundacional</a></li>
+                        <li><a href="#" class="doc-link">📄 Reglamento de funcionamiento</a></li>
+                    </ul>
+                </div>
+            </details>
+
+            <details class="accordion-item">
+                <summary>Minutas</summary>
+                <div class="accordion-content">
+                    <ul class="doc-list">
+                        <li><a href="#" class="doc-link">📝 Minuta 13/12 - Aniversario 2 años</a></li>
+                        <li><a href="#" class="doc-link">📝 Minuta Noviembre 2024</a></li>
+                        <li><a href="#" class="doc-link">📝 Minuta Octubre 2024</a></li>
+                    </ul>
+                </div>
+            </details>
+
+            <details class="accordion-item">
+                <summary>Relatos</summary>
+                <div class="accordion-content">
+                    <ul class="doc-list">
+                        <li><a href="#" class="doc-link">✍️ Dos años de lucha y organización</a></li>
+                        <li><a href="#" class="doc-link">✍️ Crónica de nuestra primera asamblea</a></li>
+                        <li><a href="#" class="doc-link">✍️ Memorias del barrio</a></li>
+                    </ul>
+                </div>
+            </details>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>🌱 Asamblea Interbarrial Parque Saavedra</p>
+            <p>Organización vecinal y participación popular</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
